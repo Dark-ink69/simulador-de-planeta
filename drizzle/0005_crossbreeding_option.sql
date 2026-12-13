@@ -1,0 +1,1 @@
+ALTER TABLE worlds ADD COLUMN crossbreeding_enabled INTEGER NOT NULL DEFAULT 1;

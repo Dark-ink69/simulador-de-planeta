@@ -1,0 +1,8 @@
+{
+  "description": "A 3D planet simulator where the user creates stars and planets, seeds unicellular life, and watches it evolve into unique creatures, with an in-planet spectator mode to walk among them.",
+  "entry": "client/dist/index.html",
+  "name": "Simulador de Planeta",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "simulador-de-planeta"
+}
